@@ -9,7 +9,7 @@ spring:
         git:
           uri: https://github.com/mariosoto28/mariobros.git # ruta del repositorio git
           searchPaths: config-data
-          default-label: Main
+          default-label: nueva-version
   security:
     user:
       name: root
